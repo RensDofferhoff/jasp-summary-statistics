@@ -1,0 +1,27 @@
+{
+  "manifest_version": 1,
+  "name": "jaspSummaryStatisticsNeo",
+  "title": "Summary Statistics (NEO)",
+  "version": "0.1.0",
+  "runtime": "python",
+  "package": "jasp_summary_statistics",
+  "protocol_version": 1,
+  "ui_api": 1,
+  "author": "JASP Team",
+  "maintainer": "JASP Team <info@jasp-stats.org>",
+  "website": "jasp-stats.org",
+  "license": "GPL (>= 2)",
+  "description": "Apply common classical and Bayesian tests from sufficient statistics, powered by NEO Python SDK, jasp-bayes, jasp-stats, jasp-graphs, and jaspbayes-rs.",
+  "analyses": [
+    "SummaryStatsTestStatistics",
+    "SummaryStatsTTestBayesianIndependentSamples",
+    "SummaryStatsTTestBayesianPairedSamples",
+    "SummaryStatsTTestBayesianOneSample",
+    "SummaryStatsCorrelationBayesianPairs",
+    "SummaryStatsRegressionLinearBayesian",
+    "SummaryStatsBinomialTestBayesian",
+    "SummaryStatsABTestBayesian",
+    "SummaryStatsBayesianZTest",
+    "SummaryStatsGeneralBayesianTests"
+  ]
+}
